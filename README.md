@@ -1,6 +1,14 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=community-building-playbook"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill community-building-playbook` · Free tool: [GitHub star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=community-building-playbook) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=community-building-playbook) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🌱 Community Building Playbook
 
-> **Build developer and user communities from scratch — from the first 10 members to a self-sustaining ecosystem.** Ambassador architecture, community-led growth (CLG), platform ops, event runbooks, and health metrics. Grounded in Notion, Lovable ($50M ARR in 6 months via CLG), AFFiNE (0→60K GitHub stars), ClickUp, Asana, and Lark. By Iris (生姜 Iris), ex-COO @ AFFiNE.
+> **Build developer and user communities from scratch — from the first 10 members to a self-sustaining ecosystem.** Ambassador architecture, community-led growth (CLG), platform ops, event runbooks, and health metrics. Grounded in Notion, Lovable ($50M ARR in 6 months via CLG), AFFiNE (0→33K GitHub stars), ClickUp, Asana, and Lark. By Iris (生姜 Iris), ex-COO @ AFFiNE.
 
 **[English](#english) | [中文](#中文)**
 
@@ -34,7 +42,7 @@ Works with Claude Code, Cursor, Windsurf, and any agent that supports the skills
 - **Health metrics dashboard** — DAU/MAU ratio, retention cohorts, ambassador activity KPIs
 - **UGC & KOC strategy** — turning active members into creators and micro-influencers
 - **Build-in-public framework** — roadmap sharing, changelogs, community-as-feedback-loop
-- **Case studies** — Notion (waitlist → enterprise), Lovable (CLG), AFFiNE (0→60K stars), ClickUp, Asana, Lark
+- **Case studies** — Notion (waitlist → enterprise), Lovable (CLG), AFFiNE (0→33K stars), ClickUp, Asana, Lark
 
 ---
 
@@ -53,7 +61,7 @@ Works with Claude Code, Cursor, Windsurf, and any agent that supports the skills
 - **活动运营**——AMA、黑客松、线上线下 meetup 的完整 runbook 与模板
 - **健康度指标看板**——DAU/MAU、留存 cohort、大使活跃 KPI
 - **UGC 与 KOC 策略**、**Build in Public 框架**
-- **案例库**——Notion、Lovable、AFFiNE（0→60K stars）、ClickUp、Asana、Lark
+- **案例库**——Notion、Lovable、AFFiNE（0→33K stars）、ClickUp、Asana、Lark
 
 ---
 
@@ -74,4 +82,4 @@ MIT-0 — free to use, modify, and redistribute. No attribution required.
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE · Browse all playbooks: [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE · Browse all playbooks: [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
